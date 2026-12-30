@@ -1,0 +1,79 @@
+ldraw.org Parts Update 2026-12
+----------------------------------------------------------------------------
+
+Redistributable Parts Library - Core Library
+----------------------------------------------------------------------------
+
+Notes created Wed, 30 Dec 2026 04:23:03 +0000 by the Parts Tracker
+
+Release statistics:
+   Total files: 438
+   New files: 391
+   New Parts: 245
+   New Subparts: 138
+   New Primitives: 6
+   New 48_Primitives: 2
+
+Moved Parts
+   2894c01.dat                ~Moved to 70358a
+   16709p09.dat               ~Moved to 37679p06
+   16709p0a.dat               ~Moved to 37679p07
+   16709p0k.dat               ~Moved to 37679p09
+   16709p0h.dat               ~Moved to 37679p08
+   16709p0m.dat               ~Moved to 37679p0b
+   16709p0l.dat               ~Moved to 37679p0a
+   16709p0n.dat               ~Moved to 37679p0c
+   16709p04.dat               ~Moved to 37679p01
+   16709p06.dat               ~Moved to 37679p03
+   16709p05.dat               ~Moved to 37679p02
+   16709p08.dat               ~Moved to 37679p05
+   16709p07.dat               ~Moved to 37679p04
+
+Renamed Parts
+   6022692c.dat               Sticker  6.3 x  3.3 with The Brick Separator Movie Poster
+   changed to    Sticker  6.4 x  3.4 with "The Brick Separator" Movie Poster
+   6022692b.dat               Sticker  6.3 x  3.3 with Mystery of the Monorail Movie Poster
+   changed to    Sticker  6.4 x  3.4 with "Mystery on the MONORAIL" Movie Poster
+   6009312e.dat               Sticker  2.2 x  1.8 with Logo Scuderia Ferrari on Red Background
+   changed to    Sticker  2.2 x  1.8 with Small Scuderia Ferrari Logo on Red Background
+   6022692a.dat               Sticker  6.3 x  3.3 with Forever Sorting Movie Poster
+   changed to    Sticker  6.4 x  3.4 with "FOREVER SORTING" Movie Poster
+   32506.dat                  Technic Bionicle Claw with Axle
+   changed to    Constraction Claw Triple with Peghole and Axle
+   57528.dat                  Technic Bionicle Weapon Pincer  8 x  7
+   changed to    Constraction Weapon Pincer  8 x  7
+   30047.dat                  Boat Mast  3 x  2 & 1/2 x 11 & 2/3 Bowsprit
+   changed to    ~Boat Mast  3 x  2.5 x 11.667 Bowsprit (Obsolete)
+   4297014hc01.dat            Sticker  3.8 x  1.6 with Yellow Nuts on Black Background (Formed)
+   changed to    Sticker  4.0 x  1.8 with Yellow Nuts on Black Background (Formed)
+   4297014h.dat               Sticker  3.8 x  1.6 with Yellow Nuts on Black Background
+   changed to    Sticker  1.8 x  4.0 with Yellow Nuts on Black Background
+   68211.dat                  Bar  1 L with Three Prongs
+   changed to    Plant Flower Stem with Three Prongs
+   3068bp78.dat               Tile  2 x  2 with Red and Green Stripes and Dark Green 'PIZZA' Pattern
+   changed to    Tile  2 x  2 with Red and Green Stripes and Dark Green "PIZZA" Pattern
+   16709p0b.dat               Minifig Hips and Legs Short with Magenta Horizontal Stripe Pattern
+   changed to    Minifig Hips and Legs Short with Magenta Horizontal Stripe
+   16709p01.dat               Minifig Hips and Legs Short with Yellow Horizontal Stripe Pattern
+   changed to    Minifig Hips and Legs Short with Yellow Horizontal Stripe
+   16709p0c.dat               Minifig Hips and Legs Short with Red Horizontal Stripe Pattern
+   changed to    Minifig Hips and Legs Short with Red Horizontal Stripe
+   16709p0d.dat               Minifig Hips and Legs Short with Dark Bluish Grey Horizontal Stripe Pattern
+   changed to    Minifig Hips and Legs Short with Dark Bluish Grey Horizontal Stripe
+   16709p0f.dat               Minifig Hips and Legs Short with Light Bluish Grey Horizontal Stripe Pattern
+   changed to    Minifig Hips and Legs Short with Light Bluish Grey Horizontal Stripe
+   16709p0e.dat               Minifig Hips and Legs Short with Dark Orange Horizontal Stripe Pattern
+   changed to    Minifig Hips and Legs Short with Dark Orange Horizontal Stripe
+   16709p0j.dat               Minifig Hips and Legs Short with Light Nougat Horizontal Stripe Pattern
+   changed to    Minifig Hips and Legs Short with Light Nougat Horizontal Stripe
+
+Other Fixed Parts
+   2894.dat                   ~Electric Train Motor  9V Top Cover
+   6009312f.dat               Sticker  1.8 x  1.8 with Iveco Stralis Truck Front with Logo Scuderia Ferrari on Red Background
+   42235.dat                  Duplo Vehicle Cement Mixer Bucket
+   6022692d.dat               Sticker  4.0 x  8.3 Trapezoidal with Movie Screen
+   s\76797s04.dat             ~Brick  3 x  3 x  1 Quarter Circle with Curved Top - Top Surface, Half
+   6908.dat                   Dome  1 x  1 x  0.667
+
+Minor Edits
+   324 Parts with minor administrative edits and/or license changes

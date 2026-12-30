@@ -1,0 +1,18 @@
+0 Tile  1 x  1 Round with Fly Pattern
+0 Name: 98138pxn.dat
+0 Author: Peter Grass [Evilspyre]
+0 !LDRAW_ORG Part UPDATE 2026-12
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !CATEGORY Tile
+0 !KEYWORDS Bricklink 98138pb471, Brickowl 1261549, Rebrickable 98138pr0117
+0 !KEYWORDS Set 40896, Set 42726, Set 42728, Set 71052, Set 72423
+
+0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
+
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\98138s02.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\98138pxns01.dat
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\98138pxns01.dat
+1 16 0 0 0 10 0 0 0 1 0 0 0 10 4-4ering.dat

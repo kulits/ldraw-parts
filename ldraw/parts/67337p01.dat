@@ -1,0 +1,19 @@
+0 Animal Stingray with Black Eyes and Light Blue Spots Pattern
+0 Name: 67337p01.dat
+0 Author: Philippe Hurbain [Philo]
+0 !LDRAW_ORG Part UPDATE 2026-12
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !CATEGORY Animal
+0 !KEYWORDS Bricklink 67337pb01, Brickowl 424845, Brickset 68632
+0 !KEYWORDS Rebrickable 67337pr0001, Set 30370, Set 60265, Set 60266
+
+0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
+
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\67337s00.dat
+
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\67337p01s01.dat
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\67337p04s03.dat
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\67337p04s03.dat

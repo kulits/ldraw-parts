@@ -1,0 +1,19 @@
+0 Tile  1 x  1 Round with Bright Light Orange Bunny & Moon Pie Pattern
+0 Name: 98138pxo.dat
+0 Author: Peter Grass [Evilspyre]
+0 !LDRAW_ORG Part UPDATE 2026-12
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !CATEGORY Tile
+0 !KEYWORDS Bricklink 98138pb286, Brickowl 1142786, Brickset 1925, Monkie Kid
+0 !KEYWORDS Moon Cake, Rebrickable 98138pr9985, Set 80032, Set 80036, Set 80038
+
+0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
+
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\98138s02.dat
+
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\98138pxos01.dat
+1 16 0 0 0 -1 0 0 0 1 0 0 0 1 s\98138pxos01.dat
+1 16 0 0 0 10 0 0 0 1 0 0 0 10 4-4ering.dat

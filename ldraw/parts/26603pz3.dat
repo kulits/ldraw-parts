@@ -1,0 +1,29 @@
+0 Tile  2 x  3 with Two White Rectangles Pattern
+0 Name: 26603pz3.dat
+0 Author: Gabriel Läufer [Dr.Bricktacular]
+0 !LDRAW_ORG Part UPDATE 2026-12
+0 !LICENSE Licensed under CC BY 4.0 : see CAreadme.txt
+
+0 BFC CERTIFY CCW
+
+0 !CATEGORY Tile
+0 !KEYWORDS Bricklink 26603pb242, Brickowl 570185, Brickset 1810, Luke Skywalker
+0 !KEYWORDS Rebrickable 26603pr0084, Set 75327, Star Wars
+
+0 !HISTORY 2026-12-30 [OrionP] Official Update 2026-12
+
+0 // Pattern-Basepart
+1 16 0 0 0 1 0 0 0 1 0 0 0 1 s\26603s01.dat
+
+0 // Pattern
+4 15 -10.5 0 19.5 -29.5 0 19.5 -29.5 0 -19.5 -10.5 0 -19.5
+4 15 29.5 0 -19.5 29.5 0 19.5 10.5 0 19.5 10.5 0 -19.5
+4 16 10.5 0 19.5 -10.5 0 19.5 -10.5 0 -19.5 10.5 0 -19.5
+4 16 -29.5 0 19.5 -30 0 20 -30 0 -20 -29.5 0 -19.5
+4 16 30 0 20 29.5 0 19.5 29.5 0 -19.5 30 0 -20
+4 16 30 0 20 -30 0 20 -29.5 0 19.5 -10.5 0 19.5
+3 16 30 0 20 -10.5 0 19.5 10.5 0 19.5
+3 16 30 0 20 10.5 0 19.5 29.5 0 19.5
+4 16 -30 0 -20 30 0 -20 29.5 0 -19.5 10.5 0 -19.5
+3 16 -10.5 0 -19.5 -29.5 0 -19.5 -30 0 -20
+3 16 10.5 0 -19.5 -10.5 0 -19.5 -30 0 -20
